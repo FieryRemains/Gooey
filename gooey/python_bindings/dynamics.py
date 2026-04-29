@@ -24,7 +24,7 @@ https://github.com/chriskiehl/Gooey/issues/755
 """
 from argparse import ArgumentParser, _SubParsersAction, _MutuallyExclusiveGroup
 from functools import wraps
-from typing import Union, Any, Mapping, Dict, Callable
+from typing import Union, Any, Dict, Callable
 
 from gooey.python_bindings.types import Success, Failure, Try, InvalidChoiceException
 from gooey.python_bindings.argparse_to_json import is_subparser
